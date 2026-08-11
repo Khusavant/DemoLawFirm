@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pay Online | Hargreaves &amp; Cole LLP</title>
+  <meta name="description" content="Secure online client payment portal for retainer deposits and legal invoices at Hargreaves &amp; Cole LLP."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,800;1,900&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/><link rel="stylesheet" href="css/inner.css"/>
+  <script>(function(){var t=localStorage.getItem('hc-theme')||'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
+</head>
+<body>
+<div id="nav-root"></div>
+
+<div class="inner-page-hero" data-bg-text="PAYMENTS">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a><span class="breadcrumb__sep">›</span>Pay Online</div>
+    <div class="s-tag">Client Portal</div>
+    <h1 style="margin-top:16px;">Secure Online<br><em>Client Payment Portal.</em></h1>
+    <p>Pay legal retainers, monthly statements, or consultation fees securely using credit card, Interac e-Transfer, or law trust bank transfer.</p>
+  </div>
+</div>
+
+<section class="section-pad">
+  <div class="container">
+    <div class="pay-grid">
+      
+      <!-- Retainer payment -->
+      <div class="pay-card reveal">
+        <div class="pay-card__icon">🔒</div>
+        <h2 class="pay-card__title">Pay Retainer Deposit</h2>
+        <p class="pay-card__desc">For new clients establishing an initial trust retainer or existing clients replenishing legal trust reserves.</p>
+        
+        <form class="pay-form" onsubmit="event.preventDefault(); alert('Redirecting to SSL encrypted legal trust gateway...');">
+          <div class="f-group">
+            <label class="f-label" for="p-file">Client / File Number (e.g. HC-2024-884)</label>
+            <input class="f-input" type="text" id="p-file" placeholder="HC-XXXX-XXXX" required />
+          </div>
+          <div class="f-group">
+            <label class="f-label" for="p-name">Cardholder Full Name</label>
+            <input class="f-input" type="text" id="p-name" placeholder="As it appears on card" required />
+          </div>
+          <div class="f-group">
+            <label class="f-label" for="p-amount">Deposit Amount (CAD)</label>
+            <input class="f-input" type="number" id="p-amount" placeholder="$0.00" min="50" step="50" required />
+          </div>
+          <button type="submit" class="btn btn--gold-lg" style="width:100%; justify-content:center;">Proceed to Trust Payment →</button>
+        </form>
+        <p class="pay-secure">🔒 Deposited directly into Law Society regulated Trust Account.</p>
+      </div>
+
+      <!-- Statement invoice payment -->
+      <div class="pay-card reveal d1">
+        <div class="pay-card__icon">💳</div>
+        <h2 class="pay-card__title">Pay Statement Invoice</h2>
+        <p class="pay-card__desc">For established clients paying monthly account statements or fixed-fee consultation balances.</p>
+        
+        <form class="pay-form" onsubmit="event.preventDefault(); alert('Redirecting to secure LawPay merchant gateway...');">
+          <div class="f-group">
+            <label class="f-label" for="i-num">Invoice Number (e.g. INV-9482)</label>
+            <input class="f-input" type="text" id="i-num" placeholder="INV-XXXX" required />
+          </div>
+          <div class="f-group">
+            <label class="f-label" for="i-email">Client Email Address</label>
+            <input class="f-input" type="email" id="i-email" placeholder="you@example.com" required />
+          </div>
+          <div class="f-group">
+            <label class="f-label" for="i-amount">Invoice Amount (CAD)</label>
+            <input class="f-input" type="number" id="i-amount" placeholder="$0.00" min="1" step="10" required />
+          </div>
+          <button type="submit" class="btn btn--gold-lg" style="width:100%; justify-content:center;">Pay Invoice Now →</button>
+        </form>
+        <p class="pay-secure">🛡 256-Bit SSL Encrypted merchant gateway. Visa, Mastercard, AMEX accepted.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Alternate Payment Methods -->
+<section class="section-pad section-bg">
+  <div class="container container--narrow">
+    <div class="s-tag reveal">Alternative Payment Options</div>
+    <h2 class="reveal d1" style="font-family:var(--serif);font-size:32px;font-weight:800;margin-top:16px;">Other ways to pay.</h2>
+    
+    <div style="margin-top:36px; display:flex; flex-direction:column; gap:20px;" class="reveal d2">
+      <div style="background:var(--surface2); padding:24px; border:1px solid var(--border);">
+        <h3 style="font-family:var(--serif); font-size:18px; font-weight:800; color:var(--gold); margin-bottom:6px;">Interac e-Transfer</h3>
+        <p style="font-size:14px; color:var(--text-muted); line-height:1.7;">Send e-Transfers to: <strong style="color:var(--text);">trust@hargreavescole.ca</strong>. Auto-deposit is enabled. Please include your File Number or Full Name in the e-Transfer message field.</p>
+      </div>
+      <div style="background:var(--surface2); padding:24px; border:1px solid var(--border);">
+        <h3 style="font-family:var(--serif); font-size:18px; font-weight:800; color:var(--gold); margin-bottom:6px;">Wire Transfer &amp; Direct Deposit</h3>
+        <p style="font-size:14px; color:var(--text-muted); line-height:1.7;">For wire transfer or electronic funds transfer (EFT) banking details (RBC Royal Bank), please contact our accounting department at <strong>(416) 300-1800 ext. 402</strong>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer><div class="container">
+  <div class="footer__grid">
+    <div class="footer__brand"><a href="index.html" class="logo"><div class="logo__mark">H&amp;C</div><div class="logo__text"><span class="logo__name">Hargreaves &amp; Cole</span><span class="logo__sub">Barristers &amp; Solicitors · Est. 2006</span></div></a><p class="footer__tagline">Employment, family, and immigration lawyers serving Toronto and the GTA since 2006.</p></div>
+    <div><div class="footer__col-title">Practice Areas</div><a class="footer__link" href="employment.html">Employment Law</a><a class="footer__link" href="family.html">Family Law</a><a class="footer__link" href="immigration.html">Immigration Law</a><a class="footer__link" href="commercial.html">Commercial Disputes</a></div>
+    <div><div class="footer__col-title">Firm</div><a class="footer__link" href="about.html">About Us</a><a class="footer__link" href="team.html">Our Team</a><a class="footer__link" href="blog.html">Blog</a><a class="footer__link" href="pay.html">Pay Online</a></div>
+    <div><div class="footer__col-title">Contact</div><a class="footer__link" href="tel:+14163001800">(416) 300-1800 — Toronto</a><a class="footer__link" href="tel:+19052210550">(905) 221-0550 — Mississauga</a></div>
+  </div>
+  <div class="footer__bottom"><div class="footer__legal">© 2024 Hargreaves &amp; Cole LLP · <a href="#">Privacy Policy</a> · <a href="#">Terms</a></div><div class="footer__badges"><span class="reg-badge">Law Society of Ontario</span><span class="reg-badge">IRCC Authorised</span></div></div>
+</div></footer>
+
+<script src="js/nav.js"></script>
+</body>
+</html>
